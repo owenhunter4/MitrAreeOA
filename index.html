@@ -736,7 +736,7 @@
             f2 = new File([blob], fileName + ".jpeg");
 
             removeBgImage(f2).then(function (imgBlob) {
-              var f3 = new File([imgBlob], fileName + ".png");
+              var f3 = new File([blob], fileName + ".png");// เปลี่ยนจาก imgBlob เป็น blob เพราะ API จาก remove.bg ใช้งานไม่ได้ตั้งแต่ 1/12/2026
               const imageRef = ref(storage, "Cars_pic/0LineLiff/" + licensePlateNumber + "/" + wFileName + "-" + licensePlateNumber);
               const metadata = {
                 contentType: 'image/png',
